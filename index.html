@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avtomobil Xarajatlari Kalkulyatori</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="icon" type="img" href="./img/car.png">
+</head>
+<body>
+  <div class="container">
+    <h1>Avtomobil Xarajatlari Kalkulyatori</h1>
+    <p>Yoqilg‘i va ta’mirlash xarajatlaringizni hisoblang va kuzating 🚗</p>
+
+    <!-- Xarajatlarni kiritish -->
+    <form id="expenseForm">
+      <input type="number" id="fuel" placeholder="Yoqilg'i (so'm)" required>
+      <input type="number" id="repair" placeholder="Ta'mirlash (so'm)" required>
+      <button type="submit">Qo‘shish</button>
+    </form>
+
+    <!-- Statistik ko‘rsatkichlar -->
+    <div class="stats">
+      <div class="card">
+        <h3>Umumiy xarajat</h3>
+        <p id="totalExpense">0 so‘m</p>
+      </div>
+      <div class="card">
+        <h3>O‘rtacha xarajat</h3>
+        <p id="averageExpense">0 so‘m</p>
+      </div>
+      <div class="card">
+        <h3>Ko‘p sarflangan</h3>
+        <p id="maxCategory">-</p>
+      </div>
+    </div>
+
+    <!-- Jadval -->
+    <h2>Xarajatlar ro‘yxati</h2>
+    <table id="expenseTable">
+      <thead>
+        <tr>
+          <th>Sana</th>
+          <th>Yoqilg‘i</th>
+          <th>Ta’mirlash</th>
+          <th>Jami</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <!-- Grafik -->
+    <h2>Statistik tahlil</h2>
+    <canvas id="expenseChart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
